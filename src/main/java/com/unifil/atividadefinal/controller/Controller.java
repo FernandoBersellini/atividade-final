@@ -6,7 +6,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
-@RequestMapping("/jogos/")
+@RequestMapping("/jogos")
 public class Controller {
 
     private final JogoService jogoService;
@@ -15,7 +15,7 @@ public class Controller {
         this.jogoService = jogoService;
     }
 
-    @GetMapping("catalago-jogos")
+    @GetMapping("catalogo-jogos")
     public ResponseEntity<?> exibirJogos() {
         return jogoService.retornarCatalago();
     }
